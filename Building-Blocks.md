@@ -24,6 +24,7 @@ User -- can watch watches --> Game_Board;
 * The `User` asks the `Lobby` to create a `Table`.
 
 ## Gatekeeper
+* 
 
 ## Lobby
 
