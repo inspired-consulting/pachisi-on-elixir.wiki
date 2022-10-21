@@ -22,9 +22,15 @@ User -- can watch watches --> Game_Board
 * The `User` is an actual person.
 * The `User` registers at the `Gatekeeper`.
 * The `User` asks the `Lobby` to create a `Table`.
+* The `User` joins a `Table`.
+* The `User` may watch a `Game Board`.
+* The `User` asks the `Game Board` for participation.
 
 ## Gatekeeper
-* 
+
+* The `Gatekeeper` is like a landing page.
+* The `Gatekeeper` registers `User`.
+* The `Gatekeeper` sends `User` to the `Lobby`.
 
 ## Lobby
 
@@ -33,3 +39,6 @@ User -- can watch watches --> Game_Board
 ## Table
 
 ## Game Board (UI and logics)
+
+* provides the game.
+* has states: waiting for participants, started, ended.
