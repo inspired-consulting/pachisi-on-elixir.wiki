@@ -4,6 +4,10 @@
 graph TD;
 
 Game_Board(Game Board)
+Gatekeeper(Gatekeeper)
+User(User)
+Table(Table)
+Lobby(Lobby)
 
 Gatekeeper -- registers --> User
 Lobby -- hosts --> User
