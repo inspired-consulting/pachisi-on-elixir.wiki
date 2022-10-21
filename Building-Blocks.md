@@ -9,7 +9,6 @@ Gatekeeper -- registers --> User;
 Lobby -- hosts --> User
 Lobby -- manages --> Table
 
-
 Table -- has a --> Game_Board
 
 User -- sits at one --> Table;
@@ -20,12 +19,15 @@ User -- can watch watches --> Game_Board;
 
 ## User
 
-The `User` is an actual person.
-The user registers at the `Gatekeeper`.
+* The `User` is an actual person.
+* The `User` registers at the `Gatekeeper`.
+* The `User` asks the `Lobby` to create a `Table`.
 
 ## Gatekeeper
 
 ## Lobby
+
+* The `Lobby` creates a `Table`.
 
 ## Table
 
