@@ -5,15 +5,15 @@ graph TD;
 
 Game_Board(Game Board)
 
-Gatekeeper -- registers --> User;
+Gatekeeper -- registers --> User
 Lobby -- hosts --> User
 Lobby -- manages --> Table
 
 Table -- has a --> Game_Board
 
-User -- sits at one --> Table;
+User -- sits at one --> Table
 Game_Board -- manages participation of --> User
-User -- can watch watches --> Game_Board;
+User -- can watch watches --> Game_Board
 
 ```
 
