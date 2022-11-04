@@ -29,7 +29,6 @@ User -- can watch watches --> Game_Board
 * The `User` can only join one `Table` at a time.
 * The `User` may watch a `Game Board`.
 * The `User` asks the `Game Board` for participation.
-* The `User` 
 
 ## Gatekeeper
 * The `Gatekeeper` is like a landing page.
