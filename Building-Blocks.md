@@ -24,28 +24,26 @@ User -- can watch watches --> Game_Board
 ## User
 
 * The `User` is an actual person.
-* The `User` registers at the `Gatekeeper`.
+* The `User` registers at the `Gatekeeper` with a username.
 * The `User` asks the `Lobby` to create a `Table`.
 * The `User` can only join one `Table` at a time.
 * The `User` may watch a `Game Board`.
 * The `User` asks the `Game Board` for participation.
+* The `User` 
 
 ## Gatekeeper
-
 * The `Gatekeeper` is like a landing page.
 * The `Gatekeeper` registers `User`.
 * The `Gatekeeper` sends `User` to the `Lobby`.
 
 ## Lobby
-* The `Lobby` creates a `Table`.
+* The `Lobby` creates a `Table` with a tablename.
 
 ## Table
-* includes instance of Game Board per default
-* hosts users
+* has a tablename.
+* includes instance of Game Board per default.
+* hosts users.
 
 ## Game Board
-* consists of UI
-* incorporates instance of game
-
-* provides the game.
+* consists of UI.
 * has states: waiting for participants, started, ended.
