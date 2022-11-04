@@ -13,7 +13,6 @@ Gatekeeper -- registers --> User
 Lobby -- hosts --> User
 Lobby -- manages --> Table
 
-Table -- has a --> Game_Board
 Table -- hosts --> User
 
 User -- sits at one --> Table
