@@ -10,11 +10,13 @@ Table(Table)
 Lobby(Lobby)
 
 Gatekeeper -- registers --> User
-Lobby -- hosts --> User
-Lobby -- manages --> Table
+Gatekeeper -- sends User --> Lobby
+Lobby -- creates --> Table
 
 User -- sits at one --> Table
-User -- can watch --> Game_Board
+User -- asks to create Table --> Lobby
+
+Table -- creates --> Game_Board
 
 ```
 
@@ -37,7 +39,7 @@ User -- can watch --> Game_Board
 
 ## Table
 * has a tablename.
-* includes instance of Game Board per default.
+* creates Game Board per default.
 * hosts users.
 
 ## Game Board
