@@ -1,7 +1,7 @@
 # Pachisi Game
 
 ```mermaid
-graph TD;
+graph TB;
 
 Game_Board(Game Board)
 Gatekeeper(Gatekeeper)
@@ -26,7 +26,7 @@ User -- can watch watches --> Game_Board
 * The `User` is an actual person.
 * The `User` registers at the `Gatekeeper`.
 * The `User` asks the `Lobby` to create a `Table`.
-* The `User` joins a `Table`.
+* The `User` can only join one `Table` at a time.
 * The `User` may watch a `Game Board`.
 * The `User` asks the `Game Board` for participation.
 
@@ -41,8 +41,13 @@ User -- can watch watches --> Game_Board
 * The `Lobby` creates a `Table`.
 
 ## Table
+* includes instance of Game Board
+* has infinite watcher-seats
+* has finite player-seats
 
-## Game Board (UI and logics)
+## Game Board
+* consists of UI
+* incorporates instance of game
 
 * provides the game.
 * has states: waiting for participants, started, ended.
