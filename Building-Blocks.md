@@ -37,13 +37,11 @@ User -- can watch watches --> Game_Board
 * The `Gatekeeper` sends `User` to the `Lobby`.
 
 ## Lobby
-
 * The `Lobby` creates a `Table`.
 
 ## Table
-* includes instance of Game Board
-* has infinite watcher-seats
-* has finite player-seats
+* includes instance of Game Board per default
+* hosts users
 
 ## Game Board
 * consists of UI
