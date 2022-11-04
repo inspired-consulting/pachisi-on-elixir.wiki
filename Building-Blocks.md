@@ -14,10 +14,11 @@ Lobby -- hosts --> User
 Lobby -- manages --> Table
 
 Table -- has a --> Game_Board
+Table -- hosts --> User
 
 User -- sits at one --> Table
 Game_Board -- manages participation of --> User
-User -- can watch watches --> Game_Board
+User -- can watch --> Game_Board
 
 ```
 
